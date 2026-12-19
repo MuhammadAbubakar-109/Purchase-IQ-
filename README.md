@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PurchaseIQ – Customer Purchase Intention
 
 React frontend (port 5173) + FastAPI backend (port 8000). Four classifiers, K-Means customer segments and a Q-learning warehouse robot.
@@ -46,3 +47,7 @@ they belong to first-time customers, who intend to buy far less often (16% vs 39
 * The data is noisy: expect ~68-70% accuracy and ROC-AUC 0.73-0.76, against 64.5% for always answering "No Purchase".
 * **Robot game:** 6x6 warehouse, pick up packages A and B and deliver them to the drop zone. Q-learning (alpha 0.1, gamma 0.95, epsilon 1.0 -> 0.05). Headline metrics come from 1,000 greedy games from random start tiles. In the frontend you can replay the trained robot from any start tile or play it yourself with the same rules and rewards.
 * Success Rate = both packages delivered; Completion Rate = share of the 2 packages delivered; Package Collection Rate = share picked up; Average Steps counts successful games only.
+=======
+# Purchase-IQ-
+Purchase IQ – A smart purchasing platform for managing and optimizing purchases.
+>>>>>>> a275df67d87b051ceaeccc4a94ba688da94c62c1
